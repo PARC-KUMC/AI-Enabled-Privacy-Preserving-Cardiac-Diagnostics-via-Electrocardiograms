@@ -1,0 +1,2 @@
+# AI-Enabled-Privacy-Preserving-Cardiac-Diagnostics-via-Electrocardiograms
+We leverage a variational autoencoder (VAE) with a dual-discriminator architecture. One adversarial branch reduces soft biometric encoding, while the other preserves clinically important discrimination of reduced left ventricular ejection fraction (LVEF). The privacy-preserving reconstructed ECGs reduced identifiability of soft biometrics.
